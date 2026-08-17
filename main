@@ -1,0 +1,12 @@
+def main():
+	book_path = "~/workspace/rhys/bookbot/books/frankenstein.txt"
+
+
+
+def get_book_text(book_path):
+	with open (book_path) as f:
+		book_text = f.read()
+	return book_text
+
+main()
+
